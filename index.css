@@ -263,7 +263,10 @@ a:hover {
 }
 
 /* Assign unique backgrounds to the new pseudo-element */
-#project0.project-with-bg::after,
+#project0.project-with-bg::after {
+    background-image: url('bj0.png');
+}
+
 #project1.project-with-bg::after {
     background-image: url('https://ajayajagiya.github.io/bg2.avif');
 }
